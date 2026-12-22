@@ -7,17 +7,17 @@
     {
       "icon": "movie",
       "label": "Главная",
-      "data": "https://noobclassic926-maker.github.io/just-xinema/data/home.json"
+      "data": "https://noobclassic926-maker.github.io/justxinema/data/home.json"
     },
     {
       "icon": "movie",
       "label": "Фильмы",
-      "data": "https://noobclassic926-maker.github.io/just-xinema/data/movies.json"
+      "data": "https://noobclassic926-maker.github.io/justxinema/data/movies.json"
     },
     {
       "icon": "movie",
       "label": "Сериалы",
-      "data": "https://noobclassic926-maker.github.io/just-xinema/data/series.json"
+      "data": "https://noobclassic926-maker.github.io/justxinema/data/series.json"
     }
   ]
 }
