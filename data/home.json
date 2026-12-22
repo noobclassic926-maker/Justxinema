@@ -1,0 +1,26 @@
+
+{
+  "type": "pages",
+  "headline": "Добро пожаловать",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,4",
+    "color": "msx-glass",
+    "imageFiller": "cover"
+  },
+  "items": [
+    {
+      "title": "JUST XINEMA",
+      "headline": "Your personal cinema",
+      "text": "Открой для себя мир кино.",
+      "image": "https://msx.benzac.de/img/bg1.jpg",
+      "tag": "WELCOME"
+    },
+    {
+      "title": "Демо-видео",
+      "text": "Проверка видеоплеера",
+      "image": "https://msx.benzac.de/img/bg2.jpg",
+      "action": "video:https://msx.benzac.de/media/video1.mp4"
+    }
+  ]
+}
