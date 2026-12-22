@@ -2,52 +2,22 @@
 {
   "name": "Just Xinema",
   "version": "1.0.0",
-  "style": "flat",
   "headline": "JUST XINEMA",
   "menu": [
     {
       "icon": "movie",
       "label": "Главная",
-      "data": {
-        "type": "pages",
-        "headline": "JUST XINEMA",
-        "template": {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "color": "msx-glass",
-          "imageFiller": "cover"
-        },
-        "items": [
-          {
-            "title": "Тест воспроизведения",
-            "label": "DEMO",
-            "text": "Добро пожаловать в Just Xinema",
-            "image": "https://msx.benzac.de/img/bg1.jpg",
-            "action": "video:https://msx.benzac.de/media/video1.mp4"
-          }
-        ]
-      }
+      "data": "https://noobclassic926-maker.github.io/just-xinema/data/home.json"
     },
     {
       "icon": "movie",
       "label": "Фильмы",
-      "data": {
-        "type": "pages",
-        "headline": "Фильмы",
-        "template": {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "color": "msx-glass",
-          "imageFiller": "cover"
-        },
-        "items": [
-          {
-            "title": "Каталог скоро появится",
-            "text": "Just Xinema",
-            "image": "https://msx.benzac.de/img/bg2.jpg"
-          }
-        ]
-      }
+      "data": "https://noobclassic926-maker.github.io/just-xinema/data/movies.json"
+    },
+    {
+      "icon": "movie",
+      "label": "Сериалы",
+      "data": "https://noobclassic926-maker.github.io/just-xinema/data/series.json"
     }
   ]
 }
