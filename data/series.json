@@ -1,0 +1,19 @@
+
+{
+  "type": "pages",
+  "headline": "Сериалы",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,2,4",
+    "color": "msx-glass",
+    "imageFiller": "cover"
+  },
+  "items": [
+    {
+      "title": "Series Collection",
+      "text": "Сериалы скоро появятся",
+      "image": "https://msx.benzac.de/img/bg3.jpg",
+      "tag": "SOON"
+    }
+  ]
+}
